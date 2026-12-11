@@ -650,6 +650,62 @@
         line-height: 1.65;
       }
 
+      /* ---------- FAQ (section 7) ---------- */
+      .faq-cat-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+      .faq-cat-nav a {
+        display: inline-flex; align-items: center; min-height: 44px;
+        padding: 8px 16px; border-radius: 999px;
+        border: 1px solid var(--line); background: var(--surface-2);
+        color: var(--ink); font-weight: 700; text-decoration: none;
+      }
+      .faq-cat-nav a:hover { border-color: var(--track); }
+      .faq-cat-nav a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+      .faq-cat { margin-top: 34px; scroll-margin-top: 16px; }
+      .faq-cat-head { display: flex; gap: 14px; align-items: baseline; flex-wrap: wrap; }
+      .faq-cat-head .cat-no {
+        font-weight: 900; color: var(--gold);
+        font-variant-numeric: tabular-nums; letter-spacing: .06em;
+      }
+      .faq-cat-head h3 {
+        font-family: "Noto Serif TC", "Noto Sans TC", serif;
+        font-size: 1.3rem; font-weight: 900; margin: 0; line-height: 1.4;
+      }
+      .faq-cat-intro { margin: 6px 0 0; color: var(--ink-soft); max-width: 760px; }
+      .faq-grid {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 18px;
+      }
+      @media (max-width: 720px) { .faq-grid { grid-template-columns: 1fr; } }
+      .faq-item {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 18px 20px;
+      }
+      .faq-item h4 {
+        margin: 0 0 8px; font-size: 1.05rem; font-weight: 900; line-height: 1.5;
+        display: flex; gap: 10px; align-items: flex-start;
+      }
+      .faq-item .q-no {
+        flex: 0 0 auto; background: var(--track); color: #fff;
+        border-radius: 8px; padding: 1px 9px; font-size: .9rem; line-height: 1.6;
+        font-variant-numeric: tabular-nums;
+      }
+      .faq-item p { margin: 6px 0; }
+      .faq-pending {
+        margin-top: 12px; padding: 10px 14px; border-radius: 10px;
+        background: color-mix(in srgb, var(--gold-bright) 16%, var(--surface));
+        border: 1px solid var(--gold-bright); font-size: .95rem;
+      }
+      .faq-pending b { color: color-mix(in srgb, var(--gold) 75%, var(--ink)); }
+      .faq-related { font-size: .95rem; margin-top: 10px; }
+      .faq-reminder {
+        margin-top: 16px; padding: 14px 18px; border-radius: var(--radius);
+        background: var(--surface-2); font-weight: 700;
+      }
+      .faq-pending-list { margin-top: 34px; }
+      .faq-pending-list ul { margin: 0; padding-left: 1.25em; }
+      .faq-pending-list li { margin: 5px 0; }
+      .mistake-wrong b { color: var(--danger); }
+      .mistake-right b { color: var(--track); }
+
       footer {
         margin-top: 64px;
         background: var(--track-dark);
@@ -703,13 +759,15 @@
       <div class="hero-inner">
         <h1>跑步訓練室</h1>
         <p class="tagline">將軍澳跑班 RuNick 嘅教學工具，一站睇晒。先入比賽成績計出 VDOT 同各區配速，再將配速換成 400 米跑道每一圈、每 300 米、每 200 米、每 100 米要用幾多時間；揀好上幾多課訓練課、邊日跑長課，成個星期其餘日子點安排亦有建議；再用肌力訓練生成器，喺屋企徒手練核心、下身或者上身；落運動場練間歇之前，先睇熟隻 Garmin 錶點 set、點睇、點 lap 圈。</p>
-        <nav class="hero-nav" aria-label="六個教學部分">
+        <nav class="hero-nav" aria-label="八個教學部分">
           <a class="gold" href="#vdot"><span class="no">01</span>VDOT 計算機</a>
           <a href="#lap-splits"><span class="no">02</span>400 米圈速換算</a>
           <a href="#weekly"><span class="no">03</span>每週安排建議</a>
           <a href="#strength"><span class="no">04</span>肌力訓練</a>
           <a href="#pace-zones"><span class="no">05</span>配速分區</a>
           <a class="alt" href="#garmin"><span class="no">06</span>Garmin 965 運動場教學</a>
+          <a href="#faq"><span class="no">07</span>常見問題 FAQ</a>
+          <a href="#common-mistakes"><span class="no">08</span>常見錯誤</a>
         </nav>
       </div>
     </header>
@@ -1213,6 +1271,254 @@
           </div>
           <div class="thumbs" data-thumbs></div>
         </div>
+      </section>
+
+      <div class="rings-divider" aria-hidden="true"><svg viewBox="0 0 116 52" focusable="false"><g fill="none" stroke-width="3.5"><circle cx="18" cy="18" r="15" stroke="#2f7fb8"/><circle cx="58" cy="18" r="15" stroke="currentColor"/><circle cx="98" cy="18" r="15" stroke="#c0453a"/><circle cx="38" cy="36" r="15" stroke="#c49a26"/><circle cx="78" cy="36" r="15" stroke="#1a8a52"/></g></svg></div>
+
+      <!-- ============ Section 7: FAQ ============ -->
+      <section class="doc" id="faq">
+        <div class="doc-head">
+          <div class="doc-badge gold" aria-hidden="true">7</div>
+          <div>
+            <h2>常見問題 FAQ</h2>
+            <p class="meta">12 條常見問題 · 配速／VDOT、每週安排、Garmin／運動場、肌力</p>
+          </div>
+        </div>
+        <p class="doc-intro">學生成日常問嘅配速、每週安排、Garmin 同肌力問題，一次過整理好，方便隨時翻查。先搵你嗰類問題，再對返下面六區速查表；如果答案同你當週課表有衝突，以教練當週安排為準。</p>
+
+        <nav class="faq-cat-nav" aria-label="常見問題分類">
+          <a href="#faq-pace">配速／VDOT（Q1–Q3）</a>
+          <a href="#faq-weekly">每週安排（Q4–Q6）</a>
+          <a href="#faq-garmin">Garmin／運動場（Q7–Q9）</a>
+          <a href="#faq-strength">肌力（Q10–Q12）</a>
+        </nav>
+
+        <div class="table-scroll">
+          <table class="zones">
+            <caption>先睇六區速查</caption>
+            <thead>
+              <tr><th scope="col">配速區</th><th scope="col">用途</th><th scope="col">上限</th><th scope="col">儲備心率</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="zone-name"><span class="z">1</span>E / L</td>
+                <td data-label="用途">輕鬆跑、長課</td>
+                <td data-label="上限">單次 30–150 分鐘；全週合計佔週跑量 80% 以上；長課佔 25–30%，最多 2.5 小時</td>
+                <td data-label="儲備心率">59–74%</td>
+              </tr>
+              <tr>
+                <td class="zone-name"><span class="z">2</span>M</td>
+                <td data-label="用途">馬拉松配速</td>
+                <td data-label="上限">單次不多於週跑量 20%</td>
+                <td data-label="儲備心率">74–84%</td>
+              </tr>
+              <tr>
+                <td class="zone-name"><span class="z">3</span>T</td>
+                <td data-label="用途">乳酸門檻</td>
+                <td data-label="上限">單次不多於週跑量 10%</td>
+                <td data-label="儲備心率">84–88%</td>
+              </tr>
+              <tr>
+                <td class="zone-name"><span class="z">4</span>A / I</td>
+                <td data-label="用途">無氧</td>
+                <td data-label="上限">單次不多於週跑量 8%</td>
+                <td data-label="儲備心率">88–95%</td>
+              </tr>
+              <tr>
+                <td class="zone-name"><span class="z">5</span>I</td>
+                <td data-label="用途">最大攝氧量</td>
+                <td data-label="上限">單次不多於週跑量 8%</td>
+                <td data-label="儲備心率">95–100%</td>
+              </tr>
+              <tr>
+                <td class="zone-name"><span class="z">6</span>R</td>
+                <td data-label="用途">技術、跑步經濟性</td>
+                <td data-label="上限">單次不多於週跑量 5%；休息 2–3 倍跑步時間</td>
+                <td data-label="儲備心率">非心率主導</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="calc-note">以下所有答案，都以 Nick 嘅六區教學系統為準。儲備心率百分比用徐國峰 KFCS 系統，即係 Garmin 根據儲備心率 % 分區嗰套，下限係 59%、74%、84%、88%、95%；靜止心率要用企立靜止心率，唔好用瞓覺最低心率。記住每區嘅上限，唔好將輕鬆日跑成訓練日。</p>
+
+        <div class="faq-cat" id="faq-pace">
+          <div class="faq-cat-head"><span class="cat-no">第一類</span><h3>配速／VDOT</h3></div>
+          <p class="faq-cat-intro">配速係用嚟控制強度，唔係用嚟證明自己。計啱起點，先至練得啱。</p>
+          <div class="faq-grid">
+            <article class="faq-item">
+              <h4><span class="q-no">Q1</span>VDOT 應該用比賽成績定目標成績計？</h4>
+              <p>用近 4–6 星期嘅比賽成績計，唔好用目標成績。VDOT 反映你而家嘅能力，訓練配速要跟返現時水平；用目標成績計，配速會偏快，好容易過度訓練。輸入嘅比賽距離越接近你準備緊嘅距離，推算通常越準。</p>
+              <p class="faq-related">相關：<a href="#vdot">第一節 VDOT 配速計算機</a></p>
+            </article>
+            <article class="faq-item">
+              <h4><span class="q-no">Q2</span>點解天氣熱要跑慢啲？</h4>
+              <p>天氣熱同潮濕嗰陣，身體要用更多力散熱，同一個配速，心率同體感都會高咗。所以熱天要主動放慢，以體感同心率為準，唔好死跟錶上面嘅配速數字。放慢唔係退步，係令訓練強度保持喺啱嘅區。</p>
+            </article>
+            <article class="faq-item">
+              <h4><span class="q-no">Q3</span>E 區跑幾慢先啱？跑慢咗會唔會冇用？</h4>
+              <p>1 區 E / L 係輕鬆、可以傾偈嘅強度，儲備心率 59–74%，單次 30–150 分鐘，全週合計佔週跑量 80% 以上。佢嘅作用係累積有氧基礎同幫你恢復，唔係要跑到攰。跑得太快，反而會影響之後訓練課嘅質素；跟足輕鬆強度，先至係啱。</p>
+              <p class="faq-related">相關：<a href="#pace-zones">第五節 配速分區</a></p>
+            </article>
+          </div>
+          <p class="faq-reminder">記住：配速表俾嘅係範圍，唔係命令。當日狀態、天氣同心率，都係調整配速嘅理由。</p>
+        </div>
+
+        <div class="faq-cat" id="faq-weekly">
+          <div class="faq-cat-head"><span class="cat-no">第二類</span><h3>每週安排</h3></div>
+          <p class="faq-cat-intro">一週點分配，決定你係越練越強，定係越練越攰。重點係大部分輕鬆，少部分有質素。</p>
+          <div class="faq-grid">
+            <article class="faq-item">
+              <h4><span class="q-no">Q4</span>點解 Easy 要佔全週 80% 以上？</h4>
+              <p>因為 1 區 E / L 負責打好有氧基礎同恢復，係成個訓練嘅地基。全週 80% 以上係輕鬆跑，先有足夠體力去完成訓練課同長課；如果日日都跑到中等強度，兩邊都做唔好，又容易累積疲勞。</p>
+              <p class="faq-related">相關：<a href="#weekly">第三節 每週安排建議</a></p>
+            </article>
+            <article class="faq-item">
+              <h4><span class="q-no">Q5</span>長課跑幾長先夠？可唔可以跑耐啲？</h4>
+              <p>長課屬於 1 區，佔週跑量 25–30%，最多 2.5 小時。夠唔夠唔係睇你跑到幾盡，而係睇比例啱唔啱、跑完恢復到幾多。超過上限，恢復成本會大增，仲可能影響下一週訓練，所以唔好自己加長。</p>
+            </article>
+            <article class="faq-item">
+              <h4><span class="q-no">Q6</span>訓練課同長課撞咗期點算？</h4>
+              <p>唔好將兩課硬湊埋同一日，亦唔好連續兩日都做高強度。先保住當週最重要嗰課，另一課改期或者減量；點調，要睇你當週跑量同恢復狀態。</p>
+              <p class="faq-pending"><b>待教練確認：</b>撞期時嘅優先次序同改期原則，等教練確認後再補充。</p>
+            </article>
+          </div>
+          <p class="faq-reminder">各區上限再提一次：2 區 M 單次不多於 20%、3 區 T 不多於 10%、4／5 區不多於 8%、6 區 R 不多於 5%。</p>
+        </div>
+
+        <div class="faq-cat" id="faq-garmin">
+          <div class="faq-cat-head"><span class="cat-no">第三類</span><h3>Garmin／運動場</h3></div>
+          <p class="faq-cat-intro">喺運動場訓練，圈數同分段要準。手錶點撳，直接影響你之後點睇數據。</p>
+          <div class="faq-grid">
+            <article class="faq-item">
+              <h4><span class="q-no">Q7</span>點解唔用 Auto Lap，要手動 Lap？</h4>
+              <p>喺跑道上，手動按 LAP 先至可以跟足你實際跑完嘅每一圈同每一組，數據最清楚。Auto Lap 容易同課表嘅分段對唔上，之後睇 Splits 就會亂。所以上堂同做間歇嗰陣，一律手動 Lap。</p>
+              <p class="faq-related">相關：<a href="#garmin">第六節 Garmin 965 運動場教學</a></p>
+            </article>
+            <article class="faq-item">
+              <h4><span class="q-no">Q8</span>休息嗰陣可唔可以按 STOP？</h4>
+              <p>休息唔好按 STOP。組間休息嗰陣，繼續計時，用 LAP 分段就得；成課跑完，先至按 STOP 再 Save。咁樣成課嘅時間、分段同休息先會完整記錄落嚟。</p>
+            </article>
+            <article class="faq-item">
+              <h4><span class="q-no">Q9</span>副場 300 米可唔可以用 Track Run？</h4>
+              <p>唔好。Track Run 係俾 400 米主場用嘅；副場係 300 米，要用返普通 Run 模式，再配合手動 LAP 記錄分段，數據先至唔會錯。</p>
+            </article>
+          </div>
+          <p class="faq-reminder">運動場口訣：主場 Track Run、副場 Run；每圈手動 LAP；休息唔按 STOP，跑完先 STOP 再 Save。</p>
+        </div>
+
+        <div class="faq-cat" id="faq-strength">
+          <div class="faq-cat-head"><span class="cat-no">第四類</span><h3>肌力</h3></div>
+          <p class="faq-cat-intro">肌力係幫你跑得更穩、更耐，唔應該搶走跑步訓練嘅恢復。</p>
+          <div class="faq-grid">
+            <article class="faq-item">
+              <h4><span class="q-no">Q10</span>肌力訓練應該喺邊日做？</h4>
+              <p>避開長課前一日同訓練課當日，唔好令雙腳喺重要課之前已經攰。揀輕鬆跑日或者休息日前後嘅空檔，令肌力同跑步互相配合，唔好互相拖累。</p>
+              <p class="faq-related">相關：<a href="#strength">第四節 肌力訓練</a></p>
+            </article>
+            <article class="faq-item">
+              <h4><span class="q-no">Q11</span>跑完即刻做肌力得唔得？</h4>
+              <p>如果嗰日係輕鬆跑，跑完做肌力一般可以，仲可以將攰集中喺同一日，之後好好恢復；但如果啱啱做完訓練課或者長課，就唔好再硬加。</p>
+              <p class="faq-pending"><b>待教練確認：</b>邊啲課之後可以即刻做、強度點分，等教練確認後再補充。</p>
+            </article>
+            <article class="faq-item">
+              <h4><span class="q-no">Q12</span>做完第二日痠痛，係咪要休息？</h4>
+              <p>輕微痠痛通常唔使完全停，可以照做輕鬆跑，幫身體恢復；但如果痠痛影響到跑姿，或者越跑越痛，就要減量甚至休息，唔好死頂。</p>
+              <p class="faq-pending"><b>待教練確認：</b>痠痛到咩程度要停、幾時要話俾教練知，等教練確認後再補充。</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="panel faq-pending-list">
+          <h3>待教練確認清單</h3>
+          <ul>
+            <li>Q6：訓練課同長課撞期，邊課優先、點改期？</li>
+            <li>Q11：邊啲跑課之後可以即刻做肌力？</li>
+            <li>Q12：痠痛到咩程度要休息或者通知教練？</li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="rings-divider" aria-hidden="true"><svg viewBox="0 0 116 52" focusable="false"><g fill="none" stroke-width="3.5"><circle cx="18" cy="18" r="15" stroke="#2f7fb8"/><circle cx="58" cy="18" r="15" stroke="currentColor"/><circle cx="98" cy="18" r="15" stroke="#c0453a"/><circle cx="38" cy="36" r="15" stroke="#c49a26"/><circle cx="78" cy="36" r="15" stroke="#1a8a52"/></g></svg></div>
+
+      <!-- ============ Section 8: Common mistakes ============ -->
+      <section class="doc" id="common-mistakes">
+        <div class="doc-head">
+          <div class="doc-badge" aria-hidden="true">8</div>
+          <div>
+            <h2>常見錯誤</h2>
+            <p class="meta">10 個最常見嘅練錯位 · 每項講明錯咗會點、同正確做法</p>
+          </div>
+        </div>
+        <p class="doc-intro">以下 10 項，係用 Daniels 方法同六區系統訓練時最容易踩中嘅位。好多時唔係練得唔夠努力，而係起點計錯、強度過咗、或者恢復唔夠。逐項對返自己有冇犯，改返啱，先至練得有效。</p>
+
+        <div class="faq-grid">
+          <article class="faq-item">
+            <h4><span class="q-no">1</span>用目標成績查 VDOT，唔係最近比賽成績</h4>
+            <p class="mistake-wrong"><b>錯咗會點：</b>VDOT 反映嘅係你而家嘅能力。用想跑到嘅目標成績去查，計出嚟嘅各區配速會偏快，每一課都變成高過處方嘅強度，好容易過度訓練，課表亦完唔成。</p>
+            <p class="mistake-right"><b>正確做法：</b>用近 4–6 星期、全力跑嘅比賽成績計，距離越接近你準備緊嘅賽事越準。等真係跑出新成績，先再更新 VDOT。</p>
+            <p class="faq-related">相關：<a href="#vdot">第一節 VDOT 配速計算機</a> · <a href="#faq-pace">FAQ Q1</a></p>
+          </article>
+
+          <article class="faq-item">
+            <h4><span class="q-no">2</span>E 跑跑太快</h4>
+            <p class="mistake-wrong"><b>錯咗會點：</b>1 區 E / L 本來負責有氧基礎同恢復，佔全週 80% 以上。跑快咗，輕鬆日變成中等強度日，身體恢復唔切，之後訓練課同長課嘅質素跟住跌。</p>
+            <p class="mistake-right"><b>正確做法：</b>跑到可以傾偈嘅強度，儲備心率保持 59–74%。E 區寧慢莫快，跑慢啲唔係冇用，係令之後嘅質素課做得好。</p>
+            <p class="faq-related">相關：<a href="#pace-zones">第五節 配速分區</a> · <a href="#faq-pace">FAQ Q3</a></p>
+          </article>
+
+          <article class="faq-item">
+            <h4><span class="q-no">3</span>I／T 課跑得比處方快</h4>
+            <p class="mistake-wrong"><b>錯咗會點：</b>T 課（3 區，儲備心率 84–88%）同 I 課（4 區 88–95%、5 區 95–100%）各有訓練目的。跑得比處方快，強度就去咗另一區，好容易提早爆、組數做唔完，恢復成本亦大增。</p>
+            <p class="mistake-right"><b>正確做法：</b>跟足處方配速範圍同心率區，做夠份量就停，唔好加碼。質素課快過處方，唔等於練多咗。</p>
+          </article>
+
+          <article class="faq-item">
+            <h4><span class="q-no">4</span>違反單課上限</h4>
+            <p class="mistake-wrong"><b>錯咗會點：</b>T 課超過週跑量 10%、I 課超過 10 公里／8%、R 課超過 8 公里／5%，即係一課食晒成個星期嘅刺激。恢復唔切，下一課質素跌，疲勞越積越多。</p>
+            <p class="mistake-right"><b>正確做法：</b>跟返六區上限：2 區 M 單次不多於 20%、3 區 T 不多於 10%、4／5 區不多於 8%、6 區 R 不多於 5%。邊個上限先到，就喺邊度停。</p>
+            <p class="faq-related">相關：<a href="#faq">第七節六區速查表</a></p>
+          </article>
+
+          <article class="faq-item">
+            <h4><span class="q-no">5</span>由短距離推算全馬目標，忽略長課耐力未夠</h4>
+            <p class="mistake-wrong"><b>錯咗會點：</b>VDOT 推算嘅等效成績，假設你嘅耐力同訓練量足以應付嗰個距離。用短距離成績推全馬，好容易高估自己，定出太快嘅目標同 M 配速，後段就爆。</p>
+            <p class="mistake-right"><b>正確做法：</b>備戰全馬，最好用半馬或 30 公里成績去計。長課耐力未夠之前，唔好照住推算數字定目標，跟返教練課表逐步累積。</p>
+          </article>
+
+          <article class="faq-item">
+            <h4><span class="q-no">6</span>里數同強度同時急升</h4>
+            <p class="mistake-wrong"><b>錯咗會點：</b>同一時間又加里數又加強度，身體適應唔切，疲勞累積，狀態跌甚至受傷；出咗問題，仲分唔清係邊一樣引起。</p>
+            <p class="mistake-right"><b>正確做法：</b>一次只改一樣：先穩住其中一邊，適應咗先再加另一邊。加幾多、幾時加，跟教練當週安排。</p>
+          </article>
+
+          <article class="faq-item">
+            <h4><span class="q-no">7</span>用陳舊成績查 VDOT</h4>
+            <p class="mistake-wrong"><b>錯咗會點：</b>太耐之前嘅成績已經唔代表而家嘅狀態。進步咗會低估你，配速太慢練唔到應有刺激；狀態跌咗又會高估你，配速太快容易過度訓練。</p>
+            <p class="mistake-right"><b>正確做法：</b>用近 4–6 星期嘅比賽成績；冇近排比賽，就用最近一次盡力嘅計時跑成績頂住先，有新比賽再入過。</p>
+            <p class="faq-related">相關：<a href="#vdot">第一節 VDOT 配速計算機</a></p>
+          </article>
+
+          <article class="faq-item">
+            <h4><span class="q-no">8</span>忽略恢復法則，賽後太快重回質素課</h4>
+            <p class="mistake-wrong"><b>錯咗會點：</b>比賽嘅疲勞未清就上質素課，身體未恢復就再加刺激，表現跌，仲容易受傷。比賽距離越長，需要嘅恢復時間越耐。</p>
+            <p class="mistake-right"><b>正確做法：</b>跟恢復法則：賽後每跑 3 公里，需 1 天 E 跑，先至重回質素課。嗰段日子只做 1 區輕鬆跑，唔好心急。</p>
+          </article>
+
+          <article class="faq-item">
+            <h4><span class="q-no">9</span>將 10% 法則當成 Daniels 方法</h4>
+            <p class="mistake-wrong"><b>錯咗會點：</b>以為每週里數加 10% 就係跟緊 Daniels，只睇里數一個數字，忽略強度同恢復跟唔跟得上，結果里數升咗，質素課同恢復就崩。</p>
+            <p class="mistake-right"><b>正確做法：</b>Daniels 用嘅係平衡法，唔係單一百分比公式：里數、強度同恢復要一齊睇，互相平衡。加唔加、加幾多，要睇當週狀態同教練安排，唔好死跟一個百分比。</p>
+          </article>
+
+          <article class="faq-item">
+            <h4><span class="q-no">10</span>炎熱潮濕下硬追配速</h4>
+            <p class="mistake-wrong"><b>錯咗會點：</b>天熱潮濕嗰陣，身體要用更多力散熱，同一個配速，心率同體感都會高咗。硬追錶上面嘅配速，輕鬆日會變訓練日，質素課亦好容易爆。</p>
+            <p class="mistake-right"><b>正確做法：</b>主動放慢，以體感同儲備心率區為準；質素課寧願行範圍入面慢嗰邊，或者減段數。放慢唔係退步，係令訓練強度保持喺啱嘅區。</p>
+            <p class="faq-related">相關：<a href="#faq-pace">FAQ Q2</a></p>
+          </article>
+        </div>
+
+        <p class="faq-reminder">十項共通點：起點要計啱、強度要跟區、份量唔好過上限、恢復要留夠。如果同當週課表有衝突，以教練課堂指示為準。</p>
       </section>
     </main>
 
