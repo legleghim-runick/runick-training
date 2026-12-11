@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://runick-training.netlify.app/sitemap.xml
