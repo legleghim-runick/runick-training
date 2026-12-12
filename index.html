@@ -692,20 +692,21 @@
       .faq-item-wide { grid-column: 1 / -1; }
       .faq-item ul { margin: 8px 0; padding-left: 1.25em; }
       .faq-item li { margin: 6px 0; }
-      .faq-pending {
-        margin-top: 12px; padding: 10px 14px; border-radius: 10px;
-        background: color-mix(in srgb, var(--gold-bright) 16%, var(--surface));
-        border: 1px solid var(--gold-bright); font-size: .95rem;
+      .faq-item table.zones { margin-top: 14px; box-shadow: none; font-size: .95rem; }
+      .faq-item table.zones caption { font-size: 1rem; }
+      .faq-item .zone-name { white-space: normal; }
+      .light-dot {
+        display: inline-block; width: 12px; height: 12px; border-radius: 50%;
+        margin-right: 8px; vertical-align: -1px;
       }
-      .faq-pending b { color: color-mix(in srgb, var(--gold) 75%, var(--ink)); }
+      .light-green { background: #1a8a52; }
+      .light-yellow { background: #e3b83c; }
+      .light-red { background: #c0453a; }
       .faq-related { font-size: .95rem; margin-top: 10px; }
       .faq-reminder {
         margin-top: 16px; padding: 14px 18px; border-radius: var(--radius);
         background: var(--surface-2); font-weight: 700;
       }
-      .faq-pending-list { margin-top: 34px; }
-      .faq-pending-list ul { margin: 0; padding-left: 1.25em; }
-      .faq-pending-list li { margin: 5px 0; }
       .mistake-wrong b { color: var(--danger); }
       .mistake-right b { color: var(--track); }
 
@@ -1421,30 +1422,88 @@
           <div class="faq-cat-head"><span class="cat-no">第四類</span><h3>肌力</h3></div>
           <p class="faq-cat-intro">肌力係幫你跑得更穩、更耐，唔應該搶走跑步訓練嘅恢復。</p>
           <div class="faq-grid">
-            <article class="faq-item">
+            <article class="faq-item faq-item-wide">
               <h4><span class="q-no">Q10</span>肌力訓練應該喺邊日做？</h4>
               <p>避開長課前一日同訓練課當日，唔好令雙腳喺重要課之前已經攰。揀輕鬆跑日或者休息日前後嘅空檔，令肌力同跑步互相配合，唔好互相拖累。</p>
               <p class="faq-related">相關：<a href="#strength">第四節 肌力訓練</a></p>
             </article>
-            <article class="faq-item">
+            <article class="faq-item faq-item-wide">
               <h4><span class="q-no">Q11</span>跑完即刻做肌力得唔得？</h4>
-              <p>如果嗰日係輕鬆跑，跑完做肌力一般可以，仲可以將攰集中喺同一日，之後好好恢復；但如果啱啱做完訓練課或者長課，就唔好再硬加。</p>
-              <p class="faq-pending"><b>待教練確認：</b>邊啲課之後可以即刻做、強度點分，等教練確認後再補充。</p>
+              <p>要睇你啱啱跑完邊一課。輕鬆跑之後做肌力，一般係最好嘅安排：將攰集中喺同一日，之後嗰日可以專心輕鬆跑或者休息，恢復得更完整。</p>
+              <p>但訓練課同長課之後，就唔好再加主力下肢肌力。嗰啲日子雙腳已經承受咗主要刺激，再硬加深蹲、弓步嗰類動作，質素做唔好之餘，仲會拖慢恢復，影響下一課。真係想郁下，最多做輕量核心、上肢或者活動度練習，唔好做到腳軟。</p>
+              <p>次序方面，先跑、後肌力。跑步係主項，要喺雙腳新鮮嗰陣保持跑姿同配速；肌力放喺後面，攰少少都唔會影響跑步質素。仲有一個大原則：重要課（訓練課、長課）之前一日，唔好做主力下肢肌力，唔好帶住痠痛去上重點課。</p>
+              <p class="faq-reminder">簡單記法：輕鬆日可以練力，重點日專心跑，重點日前一日唔好練腳。</p>
+              <table class="zones">
+                <caption>跑完邊一課，之後做唔做肌力</caption>
+                <thead>
+                  <tr><th scope="col">跑完邊一課</th><th scope="col">可唔可以即刻做肌力</th><th scope="col">點安排</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="zone-name">1 區 E / L 輕鬆跑</td>
+                    <td data-label="可唔可以即刻做肌力">可以（首選）</td>
+                    <td data-label="點安排">主力肌力放呢日，之後嗰日輕鬆跑或休息</td>
+                  </tr>
+                  <tr>
+                    <td class="zone-name">6 區 R 技術課</td>
+                    <td data-label="可唔可以即刻做肌力">只做輕量</td>
+                    <td data-label="點安排">核心、活動度，唔好主力下肢</td>
+                  </tr>
+                  <tr>
+                    <td class="zone-name">2 區 M／3 區 T 訓練課</td>
+                    <td data-label="可唔可以即刻做肌力">唔建議主力</td>
+                    <td data-label="點安排">最多輕量核心／上肢，唔好做到腳軟</td>
+                  </tr>
+                  <tr>
+                    <td class="zone-name">4／5 區 A / I、I 高強度課</td>
+                    <td data-label="可唔可以即刻做肌力">唔建議</td>
+                    <td data-label="點安排">拉伸、呼吸、補給休息優先</td>
+                  </tr>
+                  <tr>
+                    <td class="zone-name">長課（1 區，佔週量 25–30%）</td>
+                    <td data-label="可唔可以即刻做肌力">唔建議</td>
+                    <td data-label="點安排">補給同休息優先，肌力改去輕鬆跑日</td>
+                  </tr>
+                  <tr>
+                    <td class="zone-name">休息日</td>
+                    <td data-label="可唔可以即刻做肌力">可以</td>
+                    <td data-label="點安排">但唔好放喺訓練課或長課前一日</td>
+                  </tr>
+                </tbody>
+              </table>
             </article>
-            <article class="faq-item">
+            <article class="faq-item faq-item-wide">
               <h4><span class="q-no">Q12</span>做完第二日痠痛，係咪要休息？</h4>
-              <p>輕微痠痛通常唔使完全停，可以照做輕鬆跑，幫身體恢復；但如果痠痛影響到跑姿，或者越跑越痛，就要減量甚至休息，唔好死頂。</p>
-              <p class="faq-pending"><b>待教練確認：</b>痠痛到咩程度要停、幾時要話俾教練知，等教練確認後再補充。</p>
+              <p>輕微痠痛通常唔使完全停。做完肌力或者新刺激之後第二日肌肉痠，係常見反應；如果痠嘅程度輕、郁動下會慢慢鬆返、跑姿冇變，照做輕鬆跑就得，強度跟 1 區，唔好因為覺得狀態好就加速。</p>
+              <p>但有幾種情況要減量甚至休息：痠痛明顯到上落樓梯都辛苦、熱身十幾分鐘都唔見鬆、或者跑起上嚟要就住就住、跑姿變咗形。呢啲時候取消訓練課同長課，改做短距離輕鬆跑、步行或者完全休息，唔好死頂，更加唔好之後補返。</p>
+              <p>仲要分清楚「肌肉痠」同「痛」：痠係一大片肌肉攰同緊；如果係關節、骨、筋腱位置嘅尖痛，單邊特別痛，有腫、麻痺，或者越跑越痛，就唔係普通痠痛，要即刻停，話俾教練知，必要時睇醫生或者物理治療師，唔好自己估。</p>
+              <p>恢復嘅次序係：先等痠痛回落到輕微、跑姿正常，先由輕鬆跑開始，之後先加返訓練課。痠痛如果兩三日都冇改善、甚至越嚟越差，一樣要通知教練。</p>
+              <table class="zones">
+                <caption>痠痛綠黃紅：點判斷</caption>
+                <thead>
+                  <tr><th scope="col">燈號</th><th scope="col">痠痛程度</th><th scope="col">點做</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="zone-name"><span class="light-dot light-green" aria-hidden="true"></span>綠燈（約 0–3 分）</td>
+                    <td data-label="痠痛程度">輕微痠，郁下鬆返，跑姿正常</td>
+                    <td data-label="點做">照做輕鬆跑（1 區），唔好加速</td>
+                  </tr>
+                  <tr>
+                    <td class="zone-name"><span class="light-dot light-yellow" aria-hidden="true"></span>黃燈（約 4–6 分）</td>
+                    <td data-label="痠痛程度">明顯痠，上落樓梯辛苦，熱身後唔鬆，要就住跑</td>
+                    <td data-label="點做">取消訓練課／長課，改短 E、步行或休息，通知教練</td>
+                  </tr>
+                  <tr>
+                    <td class="zone-name"><span class="light-dot light-red" aria-hidden="true"></span>紅燈（約 7 分以上）</td>
+                    <td data-label="痠痛程度">尖痛、關節／骨／筋腱痛、單邊痛、腫、麻痺、越跑越痛、跑姿變形</td>
+                    <td data-label="點做">即刻停，通知教練，必要時睇醫生／物理治療師</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p class="calc-note">註：呢題係一般訓練指引，唔代替醫療判斷。學生如果有持續或者不明原因嘅痛楚，應先求醫。</p>
             </article>
           </div>
-        </div>
-
-        <div class="panel faq-pending-list">
-          <h3>待教練確認清單</h3>
-          <ul>
-            <li>Q11：邊啲跑課之後可以即刻做肌力？</li>
-            <li>Q12：痠痛到咩程度要休息或者通知教練？</li>
-          </ul>
         </div>
       </section>
 
