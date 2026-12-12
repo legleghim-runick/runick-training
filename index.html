@@ -689,6 +689,9 @@
         font-variant-numeric: tabular-nums;
       }
       .faq-item p { margin: 6px 0; }
+      .faq-item-wide { grid-column: 1 / -1; }
+      .faq-item ul { margin: 8px 0; padding-left: 1.25em; }
+      .faq-item li { margin: 6px 0; }
       .faq-pending {
         margin-top: 12px; padding: 10px 14px; border-radius: 10px;
         background: color-mix(in srgb, var(--gold-bright) 16%, var(--surface));
@@ -1376,10 +1379,18 @@
               <h4><span class="q-no">Q5</span>長課跑幾長先夠？可唔可以跑耐啲？</h4>
               <p>長課屬於 1 區，佔週跑量 25–30%，最多 2.5 小時。夠唔夠唔係睇你跑到幾盡，而係睇比例啱唔啱、跑完恢復到幾多。超過上限，恢復成本會大增，仲可能影響下一週訓練，所以唔好自己加長。</p>
             </article>
-            <article class="faq-item">
-              <h4><span class="q-no">Q6</span>訓練課同長課撞咗期點算？</h4>
-              <p>唔好將兩課硬湊埋同一日，亦唔好連續兩日都做高強度。先保住當週最重要嗰課，另一課改期或者減量；點調，要睇你當週跑量同恢復狀態。</p>
-              <p class="faq-pending"><b>待教練確認：</b>撞期時嘅優先次序同改期原則，等教練確認後再補充。</p>
+            <article class="faq-item faq-item-wide">
+              <h4><span class="q-no">Q6</span>星期六做完訓練課，星期日長課點安排？</h4>
+              <p>星期六訓練課＋星期日長課係背靠背重點課，可以咁排，但星期日嗰課要降格做純 Easy 長課，唔好再加配速。</p>
+              <ul>
+                <li><b>星期六訓練課照做：</b>T／I／R 強度唔使減，呢課係嗰星期嘅質素課。</li>
+                <li><b>星期日長課只跑 1 區 E：</b>唔加 M 配速段、唔做漸進加速、唔衝尾段。目的係累積有氧量，唔係第二課質素課。</li>
+                <li><b>長課量要封頂：</b>新手／初階 60–90 分鐘；進階備半馬 90–105 分鐘；備全馬先去到 120–150 分鐘，仍然跟全週 25–30%、最長 2.5 小時。</li>
+                <li><b>星期一必須休息或者好輕鬆：</b>背靠背之後唔可以星期一再嚟，Easy 都要短，唔舒服就全休。</li>
+                <li><b>唔係個個星期都咁排：</b>如果星期六嗰課特別辛苦（例如長 T、I 量大），嗰個星期日縮短長課一半，或者改做 45–60 分鐘 Easy，唔好硬湊里數。</li>
+                <li><b>比賽前兩星期：</b>星期六訓練減量，星期日長課同時縮短，唔好背靠背谷。</li>
+                <li><b>好處：</b>星期日喺未完全恢復之下跑長課，練到攰住跑嘅耐力，對半馬／全馬後段有幫助；前提係星期日守得住 E 配速，跑快咗就變成連續兩日質素課，傷同攰都嚟得好快。</li>
+              </ul>
             </article>
           </div>
           <p class="faq-reminder">各區上限再提一次：2 區 M 單次不多於 20%、3 區 T 不多於 10%、4／5 區不多於 8%、6 區 R 不多於 5%。</p>
@@ -1431,7 +1442,6 @@
         <div class="panel faq-pending-list">
           <h3>待教練確認清單</h3>
           <ul>
-            <li>Q6：訓練課同長課撞期，邊課優先、點改期？</li>
             <li>Q11：邊啲跑課之後可以即刻做肌力？</li>
             <li>Q12：痠痛到咩程度要休息或者通知教練？</li>
           </ul>
