@@ -179,6 +179,7 @@
         gap: 8px;
         min-height: 48px;
         padding: 10px 20px;
+        border: 2px solid transparent;
         border-radius: 999px;
         background: #f2f8f2;
         color: var(--track-dark);
@@ -186,12 +187,7 @@
         font-weight: 700;
         text-decoration: none;
         box-shadow: var(--shadow);
-      }
-      .hero-nav a.alt {
-        background: transparent;
-        color: #f2f8f2;
-        border: 2px solid rgba(255, 255, 255, .75);
-        box-shadow: none;
+        -webkit-tap-highlight-color: transparent;
       }
       .hero-nav a .no {
         font-weight: 900;
@@ -201,9 +197,19 @@
         padding: 0 8px;
         line-height: 1.5;
       }
-      .hero-nav a.alt .no { color: var(--track-dark); }
       .hero-nav a.gold { background: var(--gold-bright); color: var(--track-dark); box-shadow: var(--shadow); }
       .hero-nav a.gold .no { background: var(--track-deep); color: #fff; }
+      /* All eight pills keep a solid background in every state, so a
+         sticky hover/focus after tapping in an in-app browser (e.g.
+         Instagram) can never leave one transparent with pale text. */
+      .hero-nav a:visited { color: var(--track-dark); }
+      .hero-nav a:hover,
+      .hero-nav a:focus,
+      .hero-nav a:active { background: #ffffff; color: var(--track-dark); }
+      .hero-nav a.gold:hover,
+      .hero-nav a.gold:focus,
+      .hero-nav a.gold:active { background: var(--gold-bright); color: var(--track-dark); }
+      .hero-nav a:focus-visible { outline: 3px solid var(--gold-bright); outline-offset: 2px; }
 
       /* ---------- Layout ---------- */
       .wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
@@ -795,7 +801,7 @@
           <a href="#weekly"><span class="no">03</span>每週安排建議</a>
           <a href="#strength"><span class="no">04</span>肌力訓練</a>
           <a href="#pace-zones"><span class="no">05</span>配速分區</a>
-          <a class="alt" href="#garmin"><span class="no">06</span>Garmin 965 運動場教學</a>
+          <a href="#garmin"><span class="no">06</span>Garmin 965 運動場教學</a>
           <a href="#faq"><span class="no">07</span>常見問題 FAQ</a>
           <a href="#common-mistakes"><span class="no">08</span>常見錯誤</a>
         </nav>
